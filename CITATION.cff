@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Alternative PNT Solutions in GNSS-Denied Environments"
+abstract: "A comprehensive simulation framework for evaluating alternative Position, Navigation, and Timing (PNT) solutions in GNSS-denied environments with Extended Kalman Filter-based multi-sensor fusion."
+authors:
+  - family-names: "Çalışır"
+    given-names: "Vahit"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+version: 1.0.0
+date-released: 2026-01-06
+license: MIT
+repository-code: "https://github.com/vahitcalisir-art/PNT-Solutions-in-GNSS-Denied-Environments"
+keywords:
+  - GNSS
+  - positioning
+  - navigation
+  - sensor fusion
+  - Kalman filter
+  - UWB
+  - indoor positioning
+  - simulation
+  - Python
+  - inertial navigation
+  - spoofing detection

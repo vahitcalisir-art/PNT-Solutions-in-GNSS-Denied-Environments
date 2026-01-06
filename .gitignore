@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Local development
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keep results but ignore large files
+*.pkl
+*.h5
+
+# Word document generation scripts (not needed for repo)
+create_word_article.py
+add_figures_to_doc.py
+PNT_Research_Article_Complete.docx
