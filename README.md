@@ -1,14 +1,13 @@
-# 🛰️ Alternative PNT Solutions in GNSS-Denied Environments
+# Alternative PNT Solutions in GNSS-Denied Environments
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.XXXXXXX-blue)](https://doi.org/10.5281/zenodo.XXXXXXX)
 
 A comprehensive simulation framework for evaluating alternative Position, Navigation, and Timing (PNT) solutions in GNSS-denied and degraded environments. This repository accompanies our research paper on multi-sensor fusion for resilient positioning.
 
 ![3D Trajectory Simulation](results/figures/pnt_3d_trajectory.png)
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [Features](#features)
@@ -20,7 +19,7 @@ A comprehensive simulation framework for evaluating alternative Position, Naviga
 - [Citation](#citation)
 - [License](#license)
 
-## 🎯 Overview
+## Overview
 
 Global Navigation Satellite Systems (GNSS) are vulnerable to:
 - **Environmental denial**: Indoor environments, urban canyons
@@ -34,16 +33,16 @@ This framework evaluates and compares alternative PNT technologies:
 - **WiFi** (RSSI-based positioning)
 - **EKF Fusion** (Extended Kalman Filter multi-sensor integration)
 
-## ✨ Features
+## Features
 
-- 🔄 **2D and 3D trajectory simulation**
-- 📊 **Monte Carlo analysis** for statistical validation
-- 🛡️ **Spoofing/Jamming detection** algorithms
-- 📈 **Sensitivity analysis** for noise parameters
-- 🎨 **Publication-ready visualizations**
-- 📝 **Comprehensive mathematical models**
+- 2D and 3D trajectory simulation
+- Monte Carlo analysis for statistical validation
+- Spoofing/Jamming detection algorithms
+- Sensitivity analysis for noise parameters
+- Publication-ready visualizations
+- Comprehensive mathematical models
 
-## 🚀 Installation
+## Installation
 
 ### Prerequisites
 - Python 3.8 or higher
@@ -69,7 +68,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## ⚡ Quick Start
+## Quick Start
 
 ### Run the Jupyter Notebook
 
@@ -96,7 +95,7 @@ ekf = EKFusion(sensors=[gnss, ins, uwb, wifi])
 results = ekf.run_simulation(duration=120, dt=0.1)
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 PNT-Solutions-in-GNSS-Denied-Environments/
@@ -133,7 +132,7 @@ PNT-Solutions-in-GNSS-Denied-Environments/
     └── methodology.md
 ```
 
-## 📐 Methodology
+## Methodology
 
 ### Sensor Models
 
@@ -159,7 +158,7 @@ x = [px, py, pz, vx, vy, vz, bax, bay, baz]ᵀ
 4. **Spoofing**: False position injection
 5. **Degraded**: Urban canyon conditions
 
-## 📊 Results
+## Results
 
 ### 3D Positioning Performance
 
@@ -172,20 +171,20 @@ x = [px, py, pz, vx, vy, vz, bax, bay, baz]ᵀ
 
 ### Key Findings
 
-- 📉 **89% error reduction** with fusion vs GNSS-only
-- 🎯 **UWB achieves 0.19m accuracy** (best standalone)
-- 🛡️ **99.6% improvement** during spoofing attacks
-- ✅ **100% detection rate** for jamming/spoofing
+- 89% error reduction with fusion vs GNSS-only
+- UWB achieves 0.19m accuracy (best standalone)
+- 99.6% improvement during spoofing attacks
+- 100% detection rate for jamming/spoofing
 
 ![Performance Comparison](results/figures/pnt_publication_figure.png)
 
-## 📚 Citation
+## Citation
 
 If you use this code in your research, please cite:
 
 ```bibtex
 @software{calisir2026pnt,
-  author       = {Çalışır, Vahit},
+  author       = {Calisir, Vahit},
   title        = {Alternative PNT Solutions in GNSS-Denied Environments},
   year         = {2026},
   publisher    = {GitHub},
@@ -200,14 +199,14 @@ If you use this code in your research, please cite:
   title   = {Comparative Analysis of Alternative PNT Solutions in GNSS-Denied 
              Environments: A Comprehensive Simulation-Based Study with 3D 
              Multi-Sensor Fusion},
-  author  = {Çalışır, Vahit},
+  author  = {Calisir, Vahit},
   journal = {[Journal Name]},
   year    = {2026},
   note    = {Under Review}
 }
 ```
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
@@ -217,15 +216,11 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 📧 Contact
+## Contact
 
-**Vahit Çalışır**
+**Vahit Calisir**
 - GitHub: [@vahitcalisir-art](https://github.com/vahitcalisir-art)
-
----
-
-⭐ If you find this repository useful, please consider giving it a star!
